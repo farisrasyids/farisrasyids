@@ -1,6 +1,5 @@
 <div align="center">
   <h3>Full Stack Developer</h3>
-  <p>Gresik, East Java, Indonesia</p>
 
   <a href="https://www.linkedin.com/in/faris-rasyid-setiyono/">
     <img src="https://img.shields.io/badge/LinkedIn-Faris%20Rasyid%20Setiyono-141517?style=for-the-badge&logo=linkedin&logoColor=E84E24" alt="LinkedIn" />
@@ -17,9 +16,8 @@
 I am a **Full Stack Developer** focused on building clean, responsive, and scalable digital products from end to end—covering interface design, backend architecture, and modern web engineering.
 
 - **Focus:** Full Stack Developer
-- **Current Role:** Web Developer & UI/UX Intern at **DP3APPKB Kota Surabaya** (Jul – Dec 2026)
 - **What I Build:** End-to-end web applications with **Laravel, JavaScript & MySQL**, mobile utilities, and AI-powered tools
-- **Open To:** Full Stack Development roles, internships, and project collaborations
+- **Open To:** Full Stack Development roles and project collaborations
 
 ---
 
@@ -41,14 +39,6 @@ I am a **Full Stack Developer** focused on building clean, responsive, and scala
 | [**Status Video Optimizer**](https://github.com/farisrasyids/status-video-optimizer) | `Mobile` `Flutter` `FFmpeg` | Lightweight Flutter utility to compress, trim, and optimize videos for WhatsApp Status while preserving HD quality. |
 | **Mentora** | `Web Dev` `Laravel` `MySQL` `Figma` | End-to-end web mentoring platform featuring mentor discovery, session booking, authentication, and Figma-designed UI/UX. |
 | **Onic Laundry** | `UI/UX Design` `Figma` | Mobile app UI/UX case study covering user research, personas, user flows, high-fidelity screens, and interactive prototypes. |
-
----
-
-### Certifications & Publications
-
-- **Scientific Journal Publication** — *Pengembangan Modul Program Kegiatan (PROKEG) Terintegrasi Berbasis Laravel dan Vue.js pada Aplikasi SIAP PPAK DP3APPKB Kota Surabaya* (*Kohesi: Jurnal Sains dan Teknologi*, 2026)
-- **LLM-Based Tools & Gemini API Integration** — *Hacktiv8 Indonesia (Maju Bareng AI, supported by Google.org & ADB)*
-- **Build an AI Agent & AI Agent for Programming** — *IBM SkillsBuild x Hacktiv8 Indonesia* (Credly Verified)
 
 ---
 
