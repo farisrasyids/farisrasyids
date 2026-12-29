@@ -1,12 +1,6 @@
 <div align="center">
-  <img src="./banner_faris.png" alt="Faris Rasyid Setiyono — UI/UX Design • Web Development • Generative AI" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-  <h3>UI/UX Design &nbsp;•&nbsp; Web Development &nbsp;•&nbsp; Generative AI</h3>
-  <p>Information Systems Student @ UPN "Veteran" Jawa Timur &nbsp;|&nbsp; Gresik, East Java, Indonesia</p>
+  <h3>Full Stack Development</h3>
+  <p>Gresik, East Java, Indonesia</p>
 
   <a href="https://www.linkedin.com/in/faris-rasyid-setiyono/">
     <img src="https://img.shields.io/badge/LinkedIn-Faris%20Rasyid%20Setiyono-141517?style=for-the-badge&logo=linkedin&logoColor=E84E24" alt="LinkedIn" />
@@ -20,12 +14,12 @@
 
 ### About Me
 
-I am an **Information Systems** undergraduate at **UPN "Veteran" Jawa Timur** focusing on the intersection of **user-centered design**, **web engineering**, and **applied Generative AI**. I enjoy taking digital products from early user research and interactive Figma prototypes all the way to production web apps and LLM-powered assistants.
+I am a **Full Stack Developer** focused on building clean, responsive, and scalable digital products from end to end—covering interface design, backend architecture, and modern web engineering.
 
+- **Focus:** Full Stack Development
 - **Current Role:** Web Developer & UI/UX Intern at **DP3APPKB Kota Surabaya** (Jul – Dec 2026)
-- **What I Build:** Web applications with **Laravel & MySQL**, UI/UX systems in **Figma**, and AI chatbots/agents using **Google Gemini API**
-- **Academic & Research:** Published in *Kohesi: Jurnal Sains dan Teknologi* (2026) on integrated Laravel & Vue.js system development
-- **Open To:** Internships, project collaborations, and product engineering opportunities in **UI/UX Design**, **Web Development**, and **AI Engineering**
+- **What I Build:** End-to-end web applications with **Laravel, JavaScript & MySQL**, mobile utilities, and AI-powered tools
+- **Open To:** Full Stack Development roles, internships, and project collaborations
 
 ---
 
