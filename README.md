@@ -58,15 +58,6 @@ I am an **Information Systems** undergraduate at **UPN "Veteran" Jawa Timur** fo
 
 ---
 
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=farisrasyids&show_icons=true&hide_border=true&bg_color=141517&title_color=E84E24&icon_color=E84E24&text_color=E5E7EB" alt="Faris GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farisrasyids&layout=compact&hide_border=true&bg_color=141517&title_color=E84E24&text_color=E5E7EB" alt="Top Languages" />
-</div>
-
-<br />
-
 <div align="center">
   <sub>Built with focus on clarity, usability, and intelligent systems — let's connect on <a href="https://www.linkedin.com/in/faris-rasyid-setiyono/">LinkedIn</a>.</sub>
 </div>
