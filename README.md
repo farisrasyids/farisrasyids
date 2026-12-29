@@ -1,5 +1,5 @@
 <div align="center">
-  <h3>Full Stack Development</h3>
+  <h3>Full Stack Developer</h3>
   <p>Gresik, East Java, Indonesia</p>
 
   <a href="https://www.linkedin.com/in/faris-rasyid-setiyono/">
@@ -16,7 +16,7 @@
 
 I am a **Full Stack Developer** focused on building clean, responsive, and scalable digital products from end to end—covering interface design, backend architecture, and modern web engineering.
 
-- **Focus:** Full Stack Development
+- **Focus:** Full Stack Developer
 - **Current Role:** Web Developer & UI/UX Intern at **DP3APPKB Kota Surabaya** (Jul – Dec 2026)
 - **What I Build:** End-to-end web applications with **Laravel, JavaScript & MySQL**, mobile utilities, and AI-powered tools
 - **Open To:** Full Stack Development roles, internships, and project collaborations
